@@ -1,0 +1,81 @@
+{
+  "run_at_utc": "2026-12-17T09:40:33+00:00",
+  "python": "3.11.18",
+  "packages": {
+    "numpy": "2.4.6",
+    "pandas": "3.1.2",
+    "scikit-learn": "1.9.1",
+    "xgboost": "3.2.0"
+  },
+  "raw_data": {
+    "ticker": "^GSPC",
+    "start": "2014-01-01",
+    "end_inclusive": "2024-12-31",
+    "downloaded_at_utc": "2026-12-17T08:28:01+00:00",
+    "yfinance_version": "1.8.0",
+    "rows": 2768,
+    "first_date": "2014-01-02",
+    "last_date": "2024-12-31",
+    "file": "gspc_daily_2014-01-01_2024-12-31.csv",
+    "sha256": "48376f7c3d190b4caec67f5617f0a5ef455b1f85386306759f17e1af460ac693"
+  },
+  "data_validation": {
+    "rows": 2768,
+    "duplicate_dates": 0,
+    "index_strictly_increasing": true,
+    "rows_missing_price": 0,
+    "rows_nonpositive_price": 0,
+    "rows_ohlc_inconsistent": 0,
+    "volume_missing_or_zero": 1,
+    "large_moves": {
+      "2020-03-16": -0.1198
+    },
+    "rows_per_year": {
+      "2014": 252,
+      "2015": 252,
+      "2016": 252,
+      "2017": 251,
+      "2018": 251,
+      "2019": 252,
+      "2020": 253,
+      "2021": 252,
+      "2022": 251,
+      "2023": 250,
+      "2024": 252
+    },
+    "share_open_equals_prev_close": 0.005421033610408385
+  },
+  "cleaning": {
+    "rows_dropped_bad_price": 0,
+    "volume_values_forward_filled": 1,
+    "volume_values_still_missing": 0,
+    "volume_unreliable": false
+  },
+  "dataset_rows": 2515,
+  "label_ties": 1,
+  "development_rows": 2014,
+  "test_rows": 501,
+  "configurations_tried": 56,
+  "selected_params": {
+    "logistic_regression": {
+      "C": 0.001
+    },
+    "svm": {
+      "C": 1,
+      "gamma": 0.1
+    },
+    "random_forest": {
+      "max_depth": 3,
+      "min_samples_leaf": 20,
+      "max_features": 0.5
+    },
+    "xgboost": {
+      "n_estimators": 100,
+      "learning_rate": 0.05,
+      "max_depth": 3,
+      "reg_lambda": 1
+    }
+  },
+  "vol_20_regime_threshold": 0.1259448867311897,
+  "cost_bps": 5
+}

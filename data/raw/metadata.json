@@ -1,0 +1,12 @@
+{
+  "ticker": "^GSPC",
+  "start": "2014-01-01",
+  "end_inclusive": "2024-12-31",
+  "downloaded_at_utc": "2026-12-17T08:28:01+00:00",
+  "yfinance_version": "1.8.0",
+  "rows": 2768,
+  "first_date": "2014-01-02",
+  "last_date": "2024-12-31",
+  "file": "gspc_daily_2014-01-01_2024-12-31.csv",
+  "sha256": "48376f7c3d190b4caec67f5617f0a5ef455b1f85386306759f17e1af460ac693"
+}
